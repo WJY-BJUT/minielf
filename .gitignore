@@ -1,0 +1,11 @@
+# 编译产物
+*.o
+minielf
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+
+# 系统垃圾
+.DS_Store
